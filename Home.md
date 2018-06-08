@@ -30,7 +30,7 @@ Chart Flow of the program :-
    device options are , device 1 , device 2 , device 3 , device 4 .      
 
 
-## Second module ## 
+## Second Module ## 
 This module was for person or specifically stating for person recognition . 
 # Facial_Recognition
 Steps:
@@ -67,3 +67,8 @@ Procedure:
 
 2) Run recognition.py for real time detection.
 
+
+## Third Module ## 
+In this module we run the sentiment analysis , based on the facial expression of the person or more specifically authorised person , (_this still need to be added and merge with both the module_)
+
+## Combining the modules ##

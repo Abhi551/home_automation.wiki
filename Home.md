@@ -1,7 +1,7 @@
 The initial task was to analyse the text through nltk or textblobs.
 In nlp_and_nltk module I have worked with different functions of both for text handling , tokenizing , chunking , named entity recognition , POS(Part Of Speech) tagging , and did twitter analysis to get the polarity of tweets on the given topic , using textblob and sentiment score using nltk .
 
-This is the repo for home automation system , that includes program for controlling the devices in home.
+In this repository I have different modules and python files for home automation system (as demanded in my intern) , that includes program for controlling the devices in home.
 This has been completely tested and applied on working systems on  our own electronic devices that were set up in the office .
 **SPEECH TO SPEECH recognition**
 In this we had recognise the command given through microphone and meet the demands of user , for controlling different devices that were already connected to our hardware and servers ,(**_CURRENTLY WE HAD ONLY 4 DEVICES CONNECTED THAT ARE 4 OFFICE LIGHTS THAT WILL BE EXTENDED AFTERWARDS APART FROM LIGHTS WE CAN SET ALARM AND REMAINDERS FROM OUR MODULE TO OUR PHONES   _**).

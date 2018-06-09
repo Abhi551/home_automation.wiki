@@ -1,5 +1,5 @@
 The initial task was to analyse the text through nltk or textblobs.
-In nlp_and_nltk module I worked with different functions of both for text handling , tokenizing , chunking , named entity recognition , POS tagging , and did twitter analysis to get the polarity of tweets on the given topic , using textblob and sentiment score using nltk .
+In nlp_and_nltk module I have worked with different functions of both for text handling , tokenizing , chunking , named entity recognition , POS(Part Of Speech) tagging , and did twitter analysis to get the polarity of tweets on the given topic , using textblob and sentiment score using nltk .
 
 This is the repo for home automation system , that includes program for controlling the devices in home.
 This has been completely tested and applied on working systems on  our own electronic devices that were set up in the office .
